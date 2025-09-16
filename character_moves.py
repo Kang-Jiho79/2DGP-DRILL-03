@@ -60,9 +60,33 @@ def draw_boy(x: float, y: float):
     update_canvas()
 
 
+def move_triangle_bottom():
+    print("Moving triangle bottom")
+    pass
+
+
+def move_triangle_right():
+    print("Moving triangle right")
+    pass
+
+
+def move_triangle_left():
+    print("Moving triangle left")
+    pass
+
+
+def move_triangle():
+    print("Moving triangle")
+    move_triangle_bottom()
+    move_triangle_right()
+    move_triangle_left()
+    pass
+
+
 while True:
-    move_circle()
-    move_rectangle()
+    # move_circle()
+    # move_rectangle()
+    move_triangle()
     break
     pass
 
