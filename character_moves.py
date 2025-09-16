@@ -54,13 +54,14 @@ def move_circle():
 
 
 def draw_boy(x: float, y: float):
-    clear_canvas_now()
-    boy.draw_now(x, y)
+    clear_canvas()
+    boy.draw(x, y)
     delay(0.1)
+    update_canvas()
 
 
 while True:
-    # move_circle()
+    move_circle()
     move_rectangle()
     break
     pass
