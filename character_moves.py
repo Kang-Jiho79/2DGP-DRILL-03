@@ -62,6 +62,10 @@ def draw_boy(x: float, y: float):
 
 def move_triangle_bottom():
     print("Moving triangle bottom")
+    for r in range(0, 200, 5):
+        x = 300 + r
+        y = 300 - (math.sin(math.radians(60)) * 2 / 3 * 100)
+        draw_boy(x, y)
     pass
 
 
