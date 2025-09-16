@@ -29,7 +29,7 @@ def move_left():
 
 def move_rectangle():
     print("Moving rectangle")
-    move_top()
+    # move_top()
     move_right()
     move_bottom()
     move_left()
