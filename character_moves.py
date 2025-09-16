@@ -80,6 +80,10 @@ def move_triangle_right():
 
 def move_triangle_left():
     print("Moving triangle left")
+    for r in range(0, 200, 5):
+        x = 400 - (math.cos(math.radians(60)) * r)
+        y = 300 + (math.sin(math.radians(60)) * 4 / 3 * 100) - (math.sin(math.radians(60)) * r)
+        draw_boy(x, y)
     pass
 
 
@@ -92,8 +96,8 @@ def move_triangle():
 
 
 while True:
-    # move_circle()
-    # move_rectangle()
+    move_circle()
+    move_rectangle()
     move_triangle()
     break
     pass
