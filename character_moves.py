@@ -71,6 +71,10 @@ def move_triangle_bottom():
 
 def move_triangle_right():
     print("Moving triangle right")
+    for r in range(0, 200, 5):
+        x = 500 - (math.cos(math.radians(60)) * r)
+        y = 300 - (math.sin(math.radians(60)) * 2 / 3 * 100) + (math.sin(math.radians(60)) * r)
+        draw_boy(x, y)
     pass
 
 
